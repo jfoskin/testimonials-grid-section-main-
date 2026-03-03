@@ -4,9 +4,62 @@ body {
 
 .grid-container {
 	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	grid-template-rows: 400px 400px;
+	gap: 10px 10px;
 }
 
-.section {
-	border: 2px solid black;
+.item {
+	border: 5px solid red;
+	/* border: 5px solid black; */
+	/* border-radius: 5px; */
+	/* box-shadow: 10px 10px lightblue; */
+}
+
+.section1 {
+	grid-column: 1 / span 2;
+	grid-row: 1 / 2;
+	background: hsl(263, 55%, 52%);
+	padding: 1em;
+}
+
+.section2 {
+	background: hsl(217, 19%, 35%);
+	padding: 1em;
+}
+
+.section3 {
+	grid-column: 1 / span 1;
+	grid-row: 2 / span 2;
+}
+
+.section4 {
+	grid-column: 2 / span 2;
+	grid-row: 2 / 4;
+	background: hsl(219, 29%, 14%);
+}
+
+.section5 {
+	grid-column: 4/4;
+	grid-row: 1 / span 2;
+}
+
+.firstProfileTestimonial {
+	display: flex;
+	justify-content: space-between;
+
+	padding: 5 5;
+}
+.profile {
+	display: flex;
+	justify-content: flex-start;
+}
+
+#quote {
+	z-index: 0;
+}
+
+.profile img {
 	border-radius: 50%;
+	padding: 1rem;
 }

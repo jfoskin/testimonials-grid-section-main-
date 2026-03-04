@@ -1,19 +1,23 @@
 body {
 	background: white;
+	margin: 2rem;
 }
 
 .grid-container {
 	display: grid;
 	grid-template-columns: repeat(4, 1fr);
 	grid-template-rows: 400px 400px;
-	gap: 10px 10px;
+	gap: 2rem 2rem;
 }
 
 .item {
-	border: 5px solid red;
+	border: 1px solid black;
+	border-radius: 25px;
 	/* border: 5px solid black; */
 	/* border-radius: 5px; */
-	/* box-shadow: 10px 10px lightblue; */
+	box-shadow: 10px 10px 10px 12px lightgray;
+	padding: 1rem;
+	border-style: hidden;
 }
 
 .section1 {
@@ -57,9 +61,27 @@ body {
 
 #quote {
 	z-index: 0;
+	margin: 1rem;
 }
 
 .profile img {
 	border-radius: 50%;
 	padding: 1rem;
+}
+
+.attribution {
+	display: flex;
+	align-item: flex-end;
+}
+
+.section1,
+.section2,
+.section4 {
+	color: white;
+}
+
+strong {
+	font-family: "Barlow Semi Condensed";
+	font-weight: 500;
+	font-size: 24px;
 }

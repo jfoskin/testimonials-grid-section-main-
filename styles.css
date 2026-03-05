@@ -1,6 +1,8 @@
 body {
 	background: white;
 	margin: 2rem;
+	font-family: "Barlow Semi Condensed";
+	font
 }
 
 .grid-container {
@@ -62,6 +64,7 @@ body {
 #quote {
 	z-index: 0;
 	margin: 1rem;
+	width: 100px
 }
 
 .profile img {
@@ -81,7 +84,12 @@ body {
 }
 
 strong {
-	font-family: "Barlow Semi Condensed";
 	font-weight: 500;
-	font-size: 24px;
+	font-size: 30px;
+}
+
+@media screen and (max-width: 800px) {
+  .left, .main, .right {
+    width: 100%; /* The width is 100%, when the viewport is 800px or smaller */
+  }
 }
